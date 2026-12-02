@@ -1,0 +1,39 @@
+/* Shared OZbase themes. Brand artwork is never recolored. */
+:root[data-theme="light"]{color-scheme:light;--oz-bg:#edf1f5;--oz-panel:#f8fafc;--oz-ink:#202c3e;--oz-muted:#50617a;--oz-line:#c8d3e0;--oz-accent:#245caa}
+:root[data-theme="dark"]{color-scheme:dark;--oz-bg:#0b1020;--oz-panel:#151f32;--oz-ink:#e1e7f0;--oz-muted:#acbbd0;--oz-line:#35445e;--oz-accent:#95c6ff}
+html[data-theme],html[data-theme] body{background:var(--oz-bg);color:var(--oz-ink)}
+html[data-theme] body{background-image:none}
+.oz-theme-control{display:inline-flex!important;align-items:center;gap:8px;font:14px/1.4 system-ui,sans-serif;color:#dce5f3!important;white-space:nowrap;flex:none;letter-spacing:normal;font-weight:500}
+.oz-theme-control select{width:auto!important;min-width:108px;max-width:150px;background:#1a263b!important;color:#edf3fb!important;border:1px solid #71829b!important;border-radius:7px;padding:7px 10px!important;font:14px/1.4 system-ui,sans-serif!important;cursor:pointer}
+.oz-theme-control select:focus-visible{outline:3px solid #8ac8ff;outline-offset:3px}.oz-theme-floating{position:fixed;right:16px;bottom:16px;background:#10192a;padding:10px;border:1px solid #71829b;border-radius:9px;z-index:99}
+header .links,.siteLinks{align-items:center;flex-wrap:wrap}header nav,.nav,.siteNav,.top-inner{flex-wrap:wrap;height:auto;min-height:74px;row-gap:12px}header .nav,.top-inner{padding-top:12px;padding-bottom:12px}
+html[data-theme] header,html[data-theme] .siteHeader{background:#0c1325;color:#edf3fb;border-color:#516078}
+html[data-theme] header a,html[data-theme] .siteLinks a{color:#edf3fb}
+html[data-theme] .card,html[data-theme] .page section,html[data-theme] .panel,html[data-theme] .content-panel,html[data-theme] .tableWrap,html[data-theme] .selector,html[data-theme] .searchArea{background:var(--oz-panel);color:var(--oz-ink);border-color:var(--oz-line)}
+html[data-theme] .hero{background:radial-gradient(ellipse at 78% 10%,color-mix(in srgb,var(--oz-accent) 12%,transparent),transparent 60%)}
+html[data-theme] .hero p,html[data-theme] .card p,html[data-theme] .muted,html[data-theme] .note,html[data-theme] .sub,html[data-theme] .hint,html[data-theme] .cellSub,html[data-theme] footer{color:var(--oz-muted)}
+html[data-theme] main a:not(.button):not(.primary):not(.download),html[data-theme] footer a{color:var(--oz-accent)}
+html[data-theme] .button{background:#2c64bb;color:#fff;border-color:#587eb6}
+html[data-theme] .tag{background:var(--oz-panel);color:var(--oz-accent);border-color:var(--oz-line)}
+html[data-theme="light"] .visual{background:linear-gradient(135deg,#d4dfef,#ecf1f7)}
+html[data-theme] main aside[style]{background:var(--oz-panel)!important;border-color:var(--oz-line)!important}
+html[data-theme] main aside[style] p{color:var(--oz-muted)!important}html[data-theme] main aside[style] a{color:var(--oz-accent)!important}
+html[data-theme] input,html[data-theme] textarea,html[data-theme] select{color:var(--oz-ink);background:var(--oz-panel);border-color:var(--oz-line)}
+html[data-theme] .searchBtn,html[data-theme] .mini,html[data-theme] .translateLink,html[data-theme] .note,html[data-theme] thead th,html[data-theme] .rowhead{color:var(--oz-ink);background:var(--oz-panel);border-color:var(--oz-line)}
+html[data-theme="light"] .fiction{color:#6c4d00}html[data-theme="light"] .danger{color:#a82336}html[data-theme="light"] .unknown{color:#735600}
+html[data-theme] .homeLink{color:var(--oz-accent)}
+@media(max-width:700px){header .links,.siteLinks{gap:12px}.oz-theme-control{font-size:13px}.oz-theme-control select{min-width:100px}.top-inner{gap:12px}}
+/* Credit guide panels and export preview */
+html[data-theme="dark"]{--ink:#e1e7f0;--muted:#acbbd0;--line:#35445e;--green:#8bd9c5;--green-light:#182f31;--paper:#0b1020;--amber:#30291b;--amber-line:#75613a}
+html[data-theme="dark"] .search-area,html[data-theme="dark"] .search-line,html[data-theme="dark"] .game-card,html[data-theme="dark"] .detail,html[data-theme="dark"] #detail-dialog,html[data-theme="dark"] .dialog-toolbar,html[data-theme="dark"] .facts,html[data-theme="dark"] .empty{background:var(--oz-panel);color:var(--oz-ink);border-color:var(--oz-line)}
+html[data-theme="dark"] .game-card:hover,html[data-theme="dark"] .game-card.selected{background:#1c3439}
+html[data-theme="dark"] .output,html[data-theme="dark"] pre,html[data-theme="dark"] .secondary,html[data-theme="dark"] .dialog-toolbar button,html[data-theme="dark"] .browse-tabs button,html[data-theme="dark"] .pagination button,html[data-theme="dark"] #maker-search,html[data-theme="dark"] .actions a{background:#17253a;color:var(--oz-ink);border-color:var(--oz-line)}
+html[data-theme="dark"] .browse-tabs button.active,html[data-theme="dark"] .primary,html[data-theme="dark"] .actions a.download{background:#246b60;color:#fff}
+html[data-theme="dark"] .filters button{background:#17253a;color:var(--oz-ink);border-color:var(--oz-line)}
+html[data-theme="dark"] .filters button.active{background:#246b60;color:#fff}
+html[data-theme="dark"] .badge,html[data-theme="dark"] .game-card .tag{background:#1c3935;color:#a5e0cd;border-color:#436b60}
+html[data-theme="dark"] .badge.reference{background:#263246;color:#c5d2e6;border-color:#506079}
+html[data-theme="dark"] .attention h3,html[data-theme="dark"] .attention a{color:#f1d194}
+html[data-theme="dark"] .product .small,html[data-theme="dark"] .hash{color:var(--oz-muted)}
+html[data-theme="dark"] kbd{background:#263246;color:#c5d2e6}
+html[data-theme="light"] .checkout-card,html[data-theme="light"] .order-summary,html[data-theme="light"] .payment-card{background:var(--oz-panel);color:var(--oz-ink);border-color:var(--oz-line)}
