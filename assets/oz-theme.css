@@ -37,3 +37,5 @@ html[data-theme="dark"] .attention h3,html[data-theme="dark"] .attention a{color
 html[data-theme="dark"] .product .small,html[data-theme="dark"] .hash{color:var(--oz-muted)}
 html[data-theme="dark"] kbd{background:#263246;color:#c5d2e6}
 html[data-theme="light"] .checkout-card,html[data-theme="light"] .order-summary,html[data-theme="light"] .payment-card{background:var(--oz-panel);color:var(--oz-ink);border-color:var(--oz-line)}
+
+html[data-theme]{--bg:var(--oz-bg);--page:var(--oz-bg);--panel:var(--oz-panel);--surface:var(--oz-panel);--surface-soft:var(--oz-bg);--text:var(--oz-ink);--muted:var(--oz-muted);--line:var(--oz-line);--accent:var(--oz-accent);--accent-soft:var(--oz-panel);--focus:var(--oz-accent)}
