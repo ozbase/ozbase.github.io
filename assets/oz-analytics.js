@@ -18,7 +18,8 @@
   }
   window.goatcounter = {
     path: function () { return prefix + (path === '/' && prefix ? '' : path); },
-    referrer: safeReferrer()
+    referrer: safeReferrer(),
+    no_onload: true
   };
   document.addEventListener('click', function (event) {
     var anchor = event.target.closest && event.target.closest('a[href]');
@@ -36,11 +37,20 @@
     if (/^Telayer-/i.test(file)) title = 'Telayer（DLクリック）：' + file;
     if (/^OZbase-8KVault-/i.test(file)) title = 'OZbase 8K Vault（DLクリック）：' + file;
     if (window.goatcounter && typeof window.goatcounter.count === 'function') {
-      window.goatcounter.count({path: '/download/' + group + '/' + file, title: title, event: true});
+      window.goatcounter.count({path: '/download/' + group + '/' + file, title: title, event: true, no_session: true});
     }
   }, true);
   var script = document.createElement('script');
   script.async = true;
+  script.onload = function () {
+    var gc = window.goatcounter, original = gc.get_data;
+    gc.get_data = function (vars) { var data = original(vars); data.q = ''; return data; };
+    if (!('visibilityState' in document) || document.visibilityState === 'visible') gc.count();
+    else {
+      var visible = function () { if (document.visibilityState !== 'visible') return; document.removeEventListener('visibilitychange', visible); gc.count(); };
+      document.addEventListener('visibilitychange', visible);
+    }
+  };
   script.src = 'https://gc.zgo.at/count.js';
   script.setAttribute('data-goatcounter', 'https://ozbase.goatcounter.com/count');
   document.head.appendChild(script);
